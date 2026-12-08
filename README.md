@@ -170,7 +170,7 @@ If you use these models in your research, please cite:
   pages  = {107636},
   year   = {2021},
   issn   = {1568-4946},
-  doi    = {https://doi.org/10.1016/j.asoc.2021.107636},
+  doi    = {10.1016/j.asoc.2021.107636},
   url    = {https://www.sciencedirect.com/science/article/pii/S1568494621005573},
   author = {Mengran Liu and Weiwei Fang and Xiaodong Ma and Wenyuan Xu and Naixue Xiong and Yi Ding},
 }
